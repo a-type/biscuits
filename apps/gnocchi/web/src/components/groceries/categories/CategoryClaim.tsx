@@ -77,18 +77,12 @@ export const CategoryClaim = memo(function CategoryClaim({
 		>
 			<PeopleList count={peopleCount} size={20}>
 				{people.map((person, index) => (
-					<PeopleListAvatar
-						key={person.id}
-						index={index}
-						person={person}
-						popIn
-					/>
+					<PeopleListAvatar key={person.id} index={index} person={person} />
 				))}
 				{!people.length && (
 					<PeopleListAvatar
 						index={0}
 						person={null}
-						popIn
 						style={{
 							opacity: 0.5,
 						}}

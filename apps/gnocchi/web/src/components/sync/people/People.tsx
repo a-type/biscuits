@@ -136,7 +136,6 @@ export function PeopleListAvatar({
 }: {
 	person: UserInfo<Profile, Presence> | null;
 	index: number;
-	popIn?: boolean;
 	className?: string;
 	style?: CSSProperties;
 }) {

@@ -108,7 +108,6 @@ function PersonRelationshipItem({
 			<Avatar
 				imageSrc={photo?.url ?? null}
 				name={person.get('name')}
-				popIn={false}
 				className={cls.avatar}
 			/>
 			<span className={cls.name}>{person.get('name')}</span>

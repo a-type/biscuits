@@ -52,7 +52,6 @@ export function PresencePeople({
 					imageSrc={self?.profile.imageUrl ?? undefined}
 					name={self?.profile.name}
 					className={avatarClassName}
-					popIn={false}
 				/>
 			</AvatarList>
 		</ErrorBoundary>

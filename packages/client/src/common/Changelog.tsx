@@ -70,9 +70,13 @@ export function ChangelogDisplay({
 			<Dialog.Trigger
 				className={className}
 				data-new={hasNew}
-				render={() =>
+				render={
 					children || (
-						<Button emphasis={hasNew ? 'light' : 'ghost'} color="accent">
+						<Button
+							aria-label="Open changelog"
+							emphasis={hasNew ? 'light' : 'ghost'}
+							color="accent"
+						>
 							<Icon name="gift" />
 						</Button>
 					)
