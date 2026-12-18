@@ -149,6 +149,7 @@ export type PersonGeolocationLatitude = number;
 export type PersonGeolocationLongitude = number;
 export type PersonGeolocationLabel = string;
 export type PersonNote = string;
+export type PersonBirthday = string;
 export type PersonPhoto = EntityFile;
 export type PersonCreatedBy = string;
 export type PersonTags = ListEntity<
@@ -169,6 +170,7 @@ export type PersonInit = {
   name: string;
   geolocation?: PersonGeolocationInit | null;
   note?: string | null;
+  birthday?: string | null;
   photo?: File | null;
   createdBy?: string | null;
   tags?: PersonTagsInit;
@@ -188,6 +190,7 @@ export type PersonDestructured = {
   name: string;
   geolocation: PersonGeolocation | null;
   note: string | null;
+  birthday: string | null;
   photo: EntityFile | null;
   createdBy: string | null;
   tags: PersonTags;
@@ -207,6 +210,7 @@ export type PersonSnapshot = {
   name: string;
   geolocation: PersonGeolocationSnapshot | null;
   note: string | null;
+  birthday: string | null;
   photo: EntityFileSnapshot | null;
   createdBy: string | null;
   tags: PersonTagsSnapshot;

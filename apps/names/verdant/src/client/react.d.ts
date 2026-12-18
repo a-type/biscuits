@@ -153,14 +153,14 @@ export interface GeneratedHooks<Presence, Profile> {
   useOnePerson: <Config extends HookConfig<PersonFilter>>(
     config?: Config,
   ) => Person | null;
-  useOnePeopleUnsuspended: <Config extends HookConfig<PersonFilter>>(
+  useOnePersonUnsuspended: <Config extends HookConfig<PersonFilter>>(
     config?: Config,
   ) => { data: Person | null; status: QueryStatus };
   useAllPeople: <Config extends HookConfig<PersonFilter>>(
-    config?: Config,
+    config?: Config & { limit?: number },
   ) => Person[];
   useAllPeopleUnsuspended: <Config extends HookConfig<PersonFilter>>(
-    config?: Config,
+    config?: Config & { limit?: number },
   ) => { data: Person[]; status: QueryStatus };
   useAllPeoplePaginated: <
     Config extends HookConfig<PersonFilter> & {
@@ -200,18 +200,18 @@ export interface GeneratedHooks<Presence, Profile> {
   useOneRelationship: <Config extends HookConfig<RelationshipFilter>>(
     config?: Config,
   ) => Relationship | null;
-  useOneRelationshipsUnsuspended: <
+  useOneRelationshipUnsuspended: <
     Config extends HookConfig<RelationshipFilter>,
   >(
     config?: Config,
   ) => { data: Relationship | null; status: QueryStatus };
   useAllRelationships: <Config extends HookConfig<RelationshipFilter>>(
-    config?: Config,
+    config?: Config & { limit?: number },
   ) => Relationship[];
   useAllRelationshipsUnsuspended: <
     Config extends HookConfig<RelationshipFilter>,
   >(
-    config?: Config,
+    config?: Config & { limit?: number },
   ) => { data: Relationship[]; status: QueryStatus };
   useAllRelationshipsPaginated: <
     Config extends HookConfig<RelationshipFilter> & {
@@ -251,12 +251,14 @@ export interface GeneratedHooks<Presence, Profile> {
   useOneTag: <Config extends HookConfig<TagFilter>>(
     config?: Config,
   ) => Tag | null;
-  useOneTagsUnsuspended: <Config extends HookConfig<TagFilter>>(
+  useOneTagUnsuspended: <Config extends HookConfig<TagFilter>>(
     config?: Config,
   ) => { data: Tag | null; status: QueryStatus };
-  useAllTags: <Config extends HookConfig<TagFilter>>(config?: Config) => Tag[];
+  useAllTags: <Config extends HookConfig<TagFilter>>(
+    config?: Config & { limit?: number },
+  ) => Tag[];
   useAllTagsUnsuspended: <Config extends HookConfig<TagFilter>>(
-    config?: Config,
+    config?: Config & { limit?: number },
   ) => { data: Tag[]; status: QueryStatus };
   useAllTagsPaginated: <
     Config extends HookConfig<TagFilter> & {

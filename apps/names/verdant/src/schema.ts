@@ -42,6 +42,9 @@ const people = schema.collection({
 		note: schema.fields.string({
 			nullable: true,
 		}),
+		birthday: schema.fields.string({
+			nullable: true,
+		}),
 		photo: schema.fields.file({
 			nullable: true,
 		}),
@@ -133,7 +136,7 @@ const tags = schema.collection({
 });
 
 export default schema({
-	version: 3,
+	version: 4,
 	collections: {
 		people,
 		relationships,

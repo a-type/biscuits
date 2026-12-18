@@ -14,6 +14,7 @@ import {
 	ErrorBoundary,
 	Heading,
 	Icon,
+	Input,
 	LiveUpdateTextField,
 	RelativeTime,
 	Text,
@@ -78,11 +79,30 @@ export function PersonDetails({ person, className }: PersonDetailsProps) {
 					<Icon name="note" style={{ marginTop: 6 }} />
 					<NoteEditor person={person} style={{ flex: 1 }} />
 				</Box>
+				<BirthdayEditor person={person} />
 				<Divider padded />
 				<PersonRelationships person={person} />
 				<Divider padded />
 				<PersonManage person={person} />
 			</Box>
+		</Box>
+	);
+}
+
+function BirthdayEditor({ person }: { person: Person }) {
+	const { birthday } = hooks.useWatch(person);
+
+	return (
+		<Box gap="md" dim items="center">
+			<Icon name="gift" style={{ marginTop: 2 }} />
+			<Input
+				type="date"
+				value={birthday || ''}
+				onChange={(event) =>
+					person.set('birthday', event.currentTarget.value || null)
+				}
+				aria-label="Birthday"
+			/>
 		</Box>
 	);
 }
