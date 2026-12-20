@@ -190,9 +190,9 @@ export const GroceryListItem = forwardRef<HTMLDivElement, GroceryListItemProps>(
 								/>
 							}
 						>
-							<Collapsible.Icon>
+							<Button.Icon render={<Collapsible.Icon />}>
 								<Icon name="chevron" className="icon" />
-							</Collapsible.Icon>
+							</Button.Icon>
 						</Collapsible.Trigger>
 					</div>
 				</div>
