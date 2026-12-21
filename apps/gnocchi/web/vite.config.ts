@@ -24,7 +24,7 @@ export default defineConfig(({ mode }) => ({
 				short_name: 'Gnocchi',
 				description: 'Your grocery list, done better.',
 				theme_color: '#fdfdff',
-				background_color: '#fdfdff',
+				// background_color: '#fdfdff',
 				scope: 'https://gnocchi.biscuits.club/',
 				icons: [
 					{
