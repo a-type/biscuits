@@ -23,7 +23,7 @@ export default defineConfig(({ command, mode }) => ({
 				name: 'Names',
 				short_name: 'Names',
 				description: 'An app to help with remembering names',
-				theme_color: '#8ff8d3',
+				theme_color: '#fdfdff',
 				background_color: '#5CC787',
 				icons: [
 					{

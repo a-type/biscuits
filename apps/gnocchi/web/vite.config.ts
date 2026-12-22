@@ -23,7 +23,7 @@ export default defineConfig(({ mode }) => ({
 				name: 'Gnocchi',
 				short_name: 'Gnocchi',
 				description: 'Your grocery list, done better.',
-				// theme_color: '#fdfdff',
+				theme_color: '#fdfdff',
 				// background_color: '#fdfdff',
 				scope: 'https://gnocchi.biscuits.club/',
 				icons: [
@@ -120,9 +120,9 @@ export default defineConfig(({ mode }) => ({
 	},
 	resolve: {
 		conditions:
-			mode === 'production' ?
-				['production', 'import', 'module', 'browser', 'default']
-			:	['development', 'import', 'module', 'browser', 'default'],
+			mode === 'production'
+				? ['production', 'import', 'module', 'browser', 'default']
+				: ['development', 'import', 'module', 'browser', 'default'],
 		alias: {
 			'@': fileURLToPath(new URL('./src', import.meta.url)),
 		},
