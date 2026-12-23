@@ -798,6 +798,9 @@ importers:
       vite-plugin-circular-dependency:
         specifier: ^0.2.1
         version: 0.2.1(rollup@4.62.2)
+      wrangler:
+        specifier: 'catalog:'
+        version: 4.112.0
 
   apps/mood/verdant:
     dependencies:
