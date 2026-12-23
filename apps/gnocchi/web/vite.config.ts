@@ -14,6 +14,7 @@ export default defineConfig(({ mode }) => ({
 		}),
 		react(),
 		VitePWA({
+			useCredentials: true,
 			includeManifestIcons: true,
 			strategies: 'injectManifest',
 			srcDir: 'src',
@@ -23,7 +24,7 @@ export default defineConfig(({ mode }) => ({
 				name: 'Gnocchi',
 				short_name: 'Gnocchi',
 				description: 'Your grocery list, done better.',
-				theme_color: '#fdfdff',
+				theme_color: '#ffffff',
 				// background_color: '#fdfdff',
 				scope: 'https://gnocchi.biscuits.club/',
 				icons: [

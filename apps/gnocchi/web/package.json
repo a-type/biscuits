@@ -12,6 +12,7 @@
 		"clear": "rm -rf node_modules/.vite",
 		"icons": "node ./scripts/generateIcons.js",
 		"tsc": "tsc --build tsconfig.json",
+		"check:worker": "wrangler types && tsc --ignoreConfig --noEmit --skipLibCheck --strict --target es2022 --module esnext --moduleResolution bundler --lib es2022 worker.ts worker-configuration.d.ts",
 		"assets": "pwa-assets-generator",
 		"test:arbor": "arbor validate './src/**/*.css'"
 	},

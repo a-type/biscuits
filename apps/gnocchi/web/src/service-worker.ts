@@ -37,7 +37,14 @@ cleanupOutdatedCaches();
 // Their URLs are injected into the manifest variable below.
 // This variable must be present somewhere in your service worker file,
 // even if you decide not to use precaching. See https://cra.link/PWA
-precacheAndRoute(self.__WB_MANIFEST);
+// The Worker personalizes the manifest for each color mode.
+precacheAndRoute(
+	self.__WB_MANIFEST.filter(
+		(entry) =>
+			(typeof entry === 'string' ? entry : entry.url) !==
+			'manifest.webmanifest',
+	),
+);
 
 registerRoute(new NavigationRoute(createHandlerBoundToURL('/index.html')));
 

@@ -34,3 +34,4 @@ yarn-error.log*
 .swc
 
 dev-dist/
+worker-configuration.d.ts
