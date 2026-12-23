@@ -15,7 +15,11 @@ export default {
 			?.split(';')
 			.some((cookie) => cookie.trim() === 'gnocchi-mode=dark');
 		return Response.json(
-			{ ...manifest, theme_color: dark ? '#000000' : '#ffffff' },
+			{
+				...manifest,
+				theme_color: dark ? '#000000' : '#ffffff',
+				background_color: dark ? '#000000' : '#fdfdff',
+			},
 			{
 				headers: {
 					'Content-Type': 'application/manifest+json',
